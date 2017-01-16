@@ -6,7 +6,7 @@
 
 ====四级标题====
 
-{| border=1
+{| border=2
 | 班图
 | Ubuntu
 |-
